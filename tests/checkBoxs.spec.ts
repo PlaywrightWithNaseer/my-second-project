@@ -7,7 +7,7 @@ test("all checkboxes ",async({page})=>{
     await page.goto("https://demo.automationtesting.in/Register.html")
 
 
-
+  
    let status = page.locator("#checkbox2")
 
    await status.check()
